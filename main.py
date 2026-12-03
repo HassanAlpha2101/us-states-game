@@ -14,8 +14,8 @@ screen.addshape(image)
 turtle.shape(image)
 the_game = 1
 guessed_states = []
-missing_states = []
 while the_game<50:
+    missing_states = []
     answer = screen.textinput(title=f"[{the_game}/50] of the states correct", prompt="Enter a state :").title()
     states_list = data ["state"].to_list()
     for state in states_list:
